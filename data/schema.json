@@ -1,0 +1,106 @@
+{
+  "repo": "reddit-top-memes-engagement-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "dankmemes_top_1000.parquet",
+      "rows": 961,
+      "bytes": 80716,
+      "columns": [
+        {
+          "column": "created_utc",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "distinguished",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "edited",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "is_original_content",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "link_flair_text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "locked",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "num_comments",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "over_18",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "permalink",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "score",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "spoiler",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "stickied",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "upvote_ratio",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "username",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "comment_karma",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "link_karma",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "author_created",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "author_has_verified_email",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "author_is_mod",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "author_is_gold",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 961
+    }
+  ]
+}
